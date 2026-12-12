@@ -1,0 +1,5 @@
+# Local-only files (never commit)
+SESSION-NOTES.md
+.rtl-evidence/
+*.bak
+.DS_Store
