@@ -48,7 +48,7 @@ installer پوشهٔ `extension/` را در دایرکتوری state وب‌یو
 
 بعد در خود WebUI:
 
-1. **Settings → Preferences → Right-to-left chat layout** را روشن کنید. این تاگل داخلی است که قانون‌های RTL را فعال می‌کند؛ افزونه تاگل جداگانه‌ای اضافه نمی‌کند.
+1. **Settings → Preferences → Right-to-left chat layout** را روشن کنید. این تاگل داخلی است که قانون‌های RTL را فعال می‌کند؛ افزونه تاگل جداگانه‌ای اضافه نمی‌کند. خاموش کردنش هم افزونه را متوقف می‌کند: `dir`هایی که روی بلوک‌های چت و کادر نوشتن گذاشته حذف می‌شوند و روشن کردنش دوباره چت را طبقه‌بندی می‌کند.
 2. صفحه را یک‌بار hard reload کنید (**Cmd+Shift+R** / **Ctrl+Shift+R**).
 3. در **Settings → Extensions** چک کنید که «Persian RTL (Vazirmatn)» فعال باشد.
 

@@ -67,7 +67,10 @@ deleted, so you can restore it. Add `--purge --yes` to delete it outright.
 
 - DOM: sets `dir` attributes on chat blocks and styles chat typography.
 - Storage: none. No settings of its own; it rides on the built-in
-  `chat-content-rtl` toggle.
+  `chat-content-rtl` toggle. Turning that toggle off also stops the
+  extension: its CSS is scoped under the toggle class and the script
+  removes the `dir` attributes it set. Turning it back on reclassifies
+  the chat.
 - Network: none. All assets are served from the WebUI origin.
 - Sidecar/native host: none.
 
