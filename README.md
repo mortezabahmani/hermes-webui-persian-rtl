@@ -1,5 +1,7 @@
 # Persian RTL for Hermes WebUI
 
+[English](README.md) · [فارسی](README.fa.md)
+
 RTL layout for Hermes WebUI chat messages and the composer, with self-hosted
 Vazirmatn. Built for Persian; Arabic and Hebrew text work the same way.
 
