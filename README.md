@@ -63,9 +63,9 @@ Then, in WebUI:
 
 1. **Settings → Preferences → Right-to-left chat layout**: turn it on. This
    built-in toggle is what activates the RTL rules; the extension does not
-   add its own switch. Turning it off again removes the `dir` attributes
-   this extension set on chat blocks and the composer; turning it back on
-   reclassifies them.
+   add its own switch. Turning it off again restores the original `dir`
+   values this extension overwrote on chat blocks and the composer;
+   turning it back on reclassifies them.
 2. Hard-reload the page once (**Cmd+Shift+R** / **Ctrl+Shift+R**).
 3. Check **Settings → Extensions**: "Persian RTL (Vazirmatn)" should show as
    enabled.

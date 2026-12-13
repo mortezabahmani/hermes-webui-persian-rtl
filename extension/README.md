@@ -69,8 +69,8 @@ deleted, so you can restore it. Add `--purge --yes` to delete it outright.
 - Storage: none. No settings of its own; it rides on the built-in
   `chat-content-rtl` toggle. Turning that toggle off also stops the
   extension: its CSS is scoped under the toggle class and the script
-  removes the `dir` attributes it set. Turning it back on reclassifies
-  the chat.
+  restores the original `dir` attribute state on elements it changed.
+  Turning it back on reclassifies the chat.
 - Network: none. All assets are served from the WebUI origin.
 - Sidecar/native host: none.
 
