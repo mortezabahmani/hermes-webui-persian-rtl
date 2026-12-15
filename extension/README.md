@@ -9,6 +9,12 @@ Persian, but the same rules work for Arabic and Hebrew text.
 - Decides direction **per block** (paragraph, list item, heading, quote,
   table cell) from the Persian/Arabic vs Latin letter ratio, so a Persian
   sentence that starts with a Latin term such as `API` still reads RTL.
+  A heading inside an RTL message follows the message direction when it
+  contains any Persian/Arabic-range character, for example a Persian
+  section number before an English title.
+- Watches the page for streamed updates and reclassifies after the chat
+  root is replaced on a session switch, so later messages don't stay
+  stuck LTR.
 - Keeps list markers and blockquote rules on the right.
 - Forces Markdown tables to LTR so technical columns keep their order.
 - Keeps code blocks, inline code, diffs, math and tool output LTR.
