@@ -126,12 +126,18 @@ why they are not in this repo.
   items, headings, quotes, table cells) by Persian/Arabic vs Latin letter
   counts and sets `dir` on the block and on `.msg-body`. A Persian sentence
   starting with a Latin term such as `API` therefore stays RTL, and an
-  all-English message stays LTR.
+  all-English message stays LTR. A heading inside an RTL message that
+  carries any Persian/Arabic-range character — for example a Persian
+  section number before an English title like «۳. Time Series» — follows
+  the message direction so it lines up with its sibling headings.
 - CSS mirrors list spacing and blockquote rules to the right, forces
   Markdown tables to LTR so columns like Depth/TVD keep their technical
   order, and isolates code, links, diffs, math and tool output.
 - It observes streaming updates with a single debounced `MutationObserver`
-  on the chat root, so live replies get direction handling as they arrive.
+  on the document body, so live replies get direction handling as they
+  arrive. Watching the body rather than `#chat` matters when the app
+  replaces the chat root on a session switch: an observer bound to the old
+  node goes silent and every later message stays LTR.
 - Chat font comes from `--font-conversation` plus a scoped rule, so skins
   that override `.msg-body` font-family do not win over it. Sidebar,
   settings and workspace panels are untouched.
